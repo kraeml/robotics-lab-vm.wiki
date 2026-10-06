@@ -1,3 +1,3 @@
 Willkommen im Wiki.
 
-* [Wie erstelle ich eine README](README_erstellen)
+* [Wie erstelle ich eine README](README)
