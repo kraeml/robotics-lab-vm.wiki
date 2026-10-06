@@ -10,7 +10,7 @@ Ein Jupyter-Notebook hält beides zusammen. Du schreibst Code in eine Zelle, fü
 
 ### Das Prinzip: ein Dokument aus Zellen
 
-Ein **Jupyter-Notebook** besteht aus einzelnen Zellen. Eine Codezelle führt Programmcode aus; eine Markdown-Zelle enthält formatierten Text. So stehen Erklärung, Code und Ergebnis beieinander. ([jupyterlab.readthedocs.io](https://jupyterlab.readthedocs.io/en/stable/user/notebook.html?highlight=mode))
+Ein **Jupyter-Notebook** besteht aus einzelnen Zellen. Eine Codezelle führt Programmcode aus; eine Markdown-Zelle enthält formatierten Text. So stehen Erklärung, Code und Ergebnis beieinander. ([jupyterlab.readthedocs.io](https://jupyterlab.readthedocs.io/en/stable/user/notebook.html))
 
 Zum Beispiel: In einer Codezelle berechnest du die Umsätze:
 
